@@ -1,0 +1,19 @@
+/* Design tokens. Change colours, fonts and spacing here. */
+:root {
+  --cream: #f6efe4;
+  --offwhite: #fbf7f0;
+  --sand: #e7d9c4;
+  --terracotta: #a94a2f; /* text-safe on cream */
+  --burnt: #c2672f; /* muted burnt orange: use on dark or at large sizes */
+  --espresso: #2b1b13;
+  --clay: #7a5240;
+  --olive: #6e6b4b;
+  --line: rgba(43, 27, 19, 0.18);
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Karla', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --nav-h: 64px;
+  --tabs-h: 56px;
+  --section-y: clamp(4.5rem, 10vw, 9rem);
+}

@@ -1,0 +1,37 @@
+/* Photo wrapper: real image, or a flat colour block when the file is missing. */
+.photo {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  background: var(--sand);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo--espresso { background: var(--espresso); }
+.photo--terracotta { background: var(--terracotta); }
+.photo--sand { background: var(--sand); }
+.photo--olive { background: var(--olive); }
+.photo--clay { background: var(--clay); }
+
+.photo__label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(251, 247, 240, 0.75);
+}
+
+.photo--sand .photo__label {
+  color: rgba(43, 27, 19, 0.6);
+}

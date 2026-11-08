@@ -1,0 +1,46 @@
+.story {
+  padding: var(--section-y) 0;
+  background: var(--sand);
+}
+
+.story__photo {
+  aspect-ratio: 4 / 5;
+  height: auto;
+}
+
+.story__copy {
+  position: relative;
+  padding: 2rem 0 0;
+}
+
+.story__title {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+}
+
+.story__copy p {
+  max-width: 44ch;
+}
+
+.story__quote {
+  margin-top: 2rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--terracotta);
+}
+
+.story__review {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--clay);
+}
+
+/* On large screens the text panel overlaps the photo for an editorial feel. */
+@media (min-width: 992px) {
+  .story__copy {
+    margin-left: -4.5rem;
+    padding: 3.5rem;
+    background: var(--cream);
+  }
+}

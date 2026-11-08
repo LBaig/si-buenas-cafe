@@ -1,0 +1,6 @@
+# DEMO: block search engines while this is an unofficial concept.
+# At launch, replace with:
+#   User-agent: *
+#   Allow: /
+User-agent: *
+Disallow: /
