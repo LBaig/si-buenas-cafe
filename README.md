@@ -42,10 +42,6 @@ npm install
 npm run dev
 ```
 
-## Project Status
-
-Website mockup currently in development.
-
 ## Disclaimer
 
 This is an independent, unofficial website concept created for demonstration purposes. It is not affiliated with or endorsed by Si Buenas Café.
