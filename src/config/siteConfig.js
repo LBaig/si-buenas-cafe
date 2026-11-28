@@ -74,7 +74,7 @@ export const siteConfig = {
 
   // Shown above the menu while showReviewFlags is true.
   menuReviewNote:
-    'Demo menu/mock up menu.',
+    '',
 
   story: {
     eyebrow: 'Our Story',
@@ -86,6 +86,6 @@ export const siteConfig = {
     ],
     quote: 'Good vibes served daily.',
     reviewNote:
-      '--mock up story--',
+      '',
   },
 };
