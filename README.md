@@ -1,4 +1,4 @@
-# Si Buenas Café ☕
+# Si Buenas Café 
 
 A modern, responsive website concept for Si Buenas Café, a specialty coffee shop in Fort Lauderdale, Florida.
 
@@ -6,7 +6,7 @@ The website is designed to give customers an easy way to explore the café, brow
 
 ## Live Demo
 
-[Visit Si Buenas Café] https://si-buenas-cafe.vercel.app/
+Visit Si Buenas Café: https://si-buenas-cafe.vercel.app/
 
 ## Features
 
