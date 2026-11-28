@@ -18,10 +18,10 @@ export const images = {
     tone: 'espresso',
   },
   story: {
-    src: '/images/story.jpg',
-    alt: 'The bright, rattan-accented interior of Si Buenas Café',
-    tone: 'terracotta',
-  },
+  src: '/images/story.png',
+  alt: 'Coffee plantation in the Colombian mountains',
+  tone: 'terracotta',
+},
   // favorites: {
   //   panela: { src: '/images/panela-iced-latte.jpg', alt: 'Panela iced latte with cold foam', tone: 'terracotta' },
   //   arequipe: { src: '/images/arequipe-iced-latte.jpg', alt: 'Arequipe iced latte', tone: 'sand' },
